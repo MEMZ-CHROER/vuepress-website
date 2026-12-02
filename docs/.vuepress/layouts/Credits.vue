@@ -44,11 +44,13 @@ onMounted(() => {
         <span class="typewriter-text">Noth1ng 1s 1mp0ss1bLe 1n C0d1ng F0rever.</span>
   
         <span class="typewriter-hint">
-           &nbsp;看到那些1和0了吗？请试着<br>
+          <pre>
+            看到那些1和0了吗？请试着<br>
          「翻转个角度思考问题<br>
-           &nbsp;或许会有新的发现」<br>
-           &nbsp;没事干别老打游戏<br>
-           &nbsp;也不要忘了学点C++呦~
+            也许会有新的发现」<br>
+            没事干别老打游戏<br>
+            也不要忘了学点C++呦~
+           </pre>
         </span>
       </p>
     </div>
@@ -162,7 +164,7 @@ onMounted(() => {
          class="gitHub-btn" target="_blank" rel="noopener">
         ⭐ Star on GitHub
       </a>
-      <p class="pzl-entry">PROJECT 666 · <a href="/puzzle/">进入档案中枢 →</a></p>
+      <!-- <p class="pzl-entry">PROJECT 666 · <a href="/puzzle/">进入档案中枢 →</a></p>< -->
     </div>
   </div>
 </template>
