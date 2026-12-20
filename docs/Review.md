@@ -321,5 +321,25 @@ while(bin_n>0){
 ```
 答案：
 ```cpp
-
+#include<bits/stdc++.h>
+#define int long long //不longlong就炸了
+using namespace std;
+int calc(int n){
+    int ans=0;
+    for(int i=0;i+7<n;i+=8)ans+=4*i+14;
+    for(int j=n/8*8;j<=n;j++){
+        int tmp=j,cnt=0;
+        while(tmp>0){
+            if(tmp&1)cnt++;
+            tmp/=2;
+        }
+        if(cnt%2==1)ans+=j;
+    }
+    return ans;
+}
+signed main(){
+    int l,r;cin>>l>>r;
+    cout<<calc(r)-calc(l-1);
+    return 0;
+}
 ```
